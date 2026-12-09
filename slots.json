@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:36:27+00:00",
+ "updated": "2026-12-09T03:46:27+00:00",
  "registrars": [
   {
    "id": "aviram",
@@ -43,14 +43,6 @@
   {
    "r": "aviram",
    "t": "2026-12-15T15:00:00+02:00"
-  },
-  {
-   "r": "aviram",
-   "t": "2026-12-15T15:00:00+02:00"
-  },
-  {
-   "r": "aviram",
-   "t": "2026-12-16T15:00:00+02:00"
   },
   {
    "r": "aviram",
@@ -115,14 +107,6 @@
   {
    "r": "aviram",
    "t": "2027-01-03T15:00:00+02:00"
-  },
-  {
-   "r": "aviram",
-   "t": "2027-01-03T15:00:00+02:00"
-  },
-  {
-   "r": "aviram",
-   "t": "2027-01-04T15:00:00+02:00"
   },
   {
    "r": "aviram",
@@ -293,9 +277,5 @@
    "t": "2027-02-05T14:30:00+02:00"
   }
  ],
- "errors": [
-  "aviram: HTTP Error 500: Internal Server Error",
-  "emanuel: HTTP Error 500: Internal Server Error",
-  "orly: HTTP Error 500: Internal Server Error"
- ]
+ "errors": []
 }
