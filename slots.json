@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:16:27+00:00",
+ "updated": "2026-12-14T12:16:28+00:00",
  "registrars": [
   {
    "id": "aviram",
@@ -293,5 +293,7 @@
    "t": "2027-02-12T12:00:00+02:00"
   }
  ],
- "errors": []
+ "errors": [
+  "emanuel: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+ ]
 }
