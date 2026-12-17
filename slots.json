@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:06:27+00:00",
+ "updated": "2026-12-17T19:56:38+00:00",
  "registrars": [
   {
    "id": "aviram",
@@ -289,5 +289,9 @@
    "t": "2027-02-15T15:00:00+02:00"
   }
  ],
- "errors": []
+ "errors": [
+  "aviram: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "emanuel: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "orly: <urlopen error [Errno 11001] getaddrinfo failed>"
+ ]
 }
