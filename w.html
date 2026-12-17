@@ -32,7 +32,7 @@ const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&
 if (!/^[A-Za-z0-9]{8,16}$/.test(t)) show('הקישור לא שלם 🤔', 'כדאי לפתוח שוב את הקישור מההודעה המקורית.');
 else fetch(HOOK + '?a=w&t=' + t).then(r => r.json()).then(r => {
   if (!r.ok) { show(r.error === 'expired' ? 'הקישור כבר פג (עברו 7 ימים) ⌛' : 'לא מצאתי את התשובה 🤔', 'אפשר להעתיק את התשובה מההודעה השנייה שקיבלת בווטסאפ.'); return; }
-  const link = 'https://wa.me/' + r.phone + '?text=' + encodeURIComponent(r.text);
+  const link = 'https://api.whatsapp.com/send?phone=' + r.phone + '&text=' + encodeURIComponent(r.text);   // לא wa.me: שם האימוג'י נשבר בהפניה
   show('התשובה מוכנה ✅', '<div class="txt">' + esc(r.text) + '</div>' +
     '<a class="btn wa" href="' + link + '">💬 לפתוח את השיחה עם התשובה כתובה</a>' +
     '<button class="btn cp" id="cp">📋 להעתיק את התשובה</button>' +
