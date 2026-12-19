@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:16:28+00:00",
+ "updated": "2026-12-19T05:06:27+00:00",
  "registrars": [
   {
    "id": "aviram",
@@ -237,5 +237,8 @@
    "t": "2027-02-16T15:00:00+02:00"
   }
  ],
- "errors": []
+ "errors": [
+  "aviram: The read operation timed out",
+  "emanuel: The read operation timed out"
+ ]
 }
