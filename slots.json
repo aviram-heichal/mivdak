@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:16:28+00:00",
+ "updated": "2026-12-19T05:36:28+00:00",
  "registrars": [
   {
    "id": "aviram",
@@ -237,5 +237,9 @@
    "t": "2027-02-16T15:00:00+02:00"
   }
  ],
- "errors": []
+ "errors": [
+  "aviram: HTTP Error 500: Internal Server Error",
+  "emanuel: HTTP Error 500: Internal Server Error",
+  "orly: HTTP Error 500: Internal Server Error"
+ ]
 }
